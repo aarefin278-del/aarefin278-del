@@ -8,12 +8,6 @@ Cybersecurity research, network security, Security Operations Center (SOC) proje
 🤝 Seeking Guidance In:
 Threat Detection and Analysis, SIEM implementation, Incident Response, Security Monitoring, and practical cybersecurity techniques.
 
-🌱 Currently Learning:
-SOC Operations and Analysis, Network Security, Linux Administration, SIEM (Wazuh), Python Automation, and Cloud Security.
-
-💬 Ask Me About:
-Networking Fundamentals, Linux, Nmap, Wireshark, Wazuh SIEM, and hands-on cybersecurity labs.
-
 ⚡ My Philosophy:
 I believe the most effective way to learn cybersecurity is through hands-on practice — building security labs, simulating controlled attack scenarios, analyzing security events, and investigating incidents from a real-world SOC analyst's perspective.
 
